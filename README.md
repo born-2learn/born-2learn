@@ -2,7 +2,7 @@
 
 <h3> 👨🏻‍💻 About Me </h3>
 
-- 🎓 &nbsp; Pursuing **PhD** in Computer Engineering & Quantum Computing at North Carolina State University. 
+- 🎓 &nbsp; **PhD** in Computer Engineering & Quantum Computing from North Carolina State University. 
 - 💼 &nbsp; Worked as a **Quantum Research Intern at UCLA**.
 - 🤔 &nbsp; Exploring the **Qiskit** and **Pennylane** compilers and also working on new **Quantum Machine Learning** projects.
 - 🌱 &nbsp; Learning more about **Quantum Machine Learning** and Artificial Intelligence.
@@ -17,8 +17,6 @@
 
 
 <br/>
-
-[![Syed Farhan's GitHub Stats](https://github-readme-stats.vercel.app/api?username=born-2learn&show_icons=true)](https://github.com/born-2learn)
 
 <h3> 🤝🏻 Connect with Me </h3>
 
